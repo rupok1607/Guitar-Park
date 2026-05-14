@@ -1,0 +1,270 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+    position:relative;
+    height:75vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:url("https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1600&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
+
+/* glowing effect */
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:orange;
+    filter:blur(150px);
+    opacity:0.15;
+    top:20%;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    padding:20px;
+}
+
+.content h1{
+    font-size:clamp(45px,6vw,100px);
+    color:orange;
+    letter-spacing:3px;
+}
+
+.content p{
+    margin-top:15px;
+    font-size:clamp(14px,2vw,20px);
+    color:#ddd;
+    max-width:700px;
+    margin-inline:auto;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+
+    padding:80px 8%;
+    background:#050505;
+}
+
+.card{
+    text-decoration:none;
+    color:white;
+
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.12);
+
+    padding:45px 25px;
+    border-radius:22px;
+
+    text-align:center;
+
+    backdrop-filter:blur(15px);
+
+    transition:0.4s;
+
+    position:relative;
+    overflow:hidden;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    height:4px;
+    width:100%;
+    background:linear-gradient(90deg,orange,#ff4d00,orange);
+}
+
+.card:hover{
+    transform:translateY(-14px) scale(1.04);
+    box-shadow:0 0 40px rgba(255,165,0,0.25);
+}
+
+.icon{
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.card h2{
+    color:orange;
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.card p{
+    font-size:14px;
+    color:#bbb;
+    line-height:22px;
+}
+
+/* INFO SECTION */
+
+.info{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.info h2{
+    font-size:40px;
+    margin-bottom:40px;
+    color:white;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.info-box{
+    padding:25px;
+    background:rgba(255,255,255,0.04);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:15px;
+
+    transition:0.3s;
+}
+
+.info-box:hover{
+    background:rgba(255,165,0,0.12);
+    transform:translateY(-8px);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:25px;
+
+    color:#777;
+    border-top:1px solid rgba(255,255,255,0.08);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero{
+        height:60vh;
+    }
+
+    .info h2{
+        font-size:28px;
+    }
+}
+/* =========================
+   WHY SECTION (UPGRADED)
+========================= */
+
+.info{
+    padding:100px 8%;
+
+    text-align:center;
+
+    position:relative;
+
+    background:url("https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1600&auto=format&fit=crop");
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* dark overlay */
+
+.info::before{
+    content:"";
+
+    position:absolute;
+    inset:0;
+
+    background:rgba(0,0,0,0.75);
+}
+
+.info h2{
+    position:relative;
+    z-index:2;
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+    color:white;
+}
+
+/* grid */
+
+.info-grid{
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+    gap:25px;
+}
+
+/* box design */
+
+.info-box{
+    padding:30px 20px;
+
+    background:rgba(255,255,255,0.06);
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    border-radius:18px;
+
+    backdrop-filter:blur(12px);
+
+    color:white;
+
+    font-size:16px;
+
+    transition:0.4s;
+}
+
+/* hover effect */
+
+.info-box:hover{
+    transform:translateY(-10px) scale(1.03);
+
+    background:rgba(255,165,0,0.15);
+
+    box-shadow:0 0 30px rgba(255,165,0,0.2);
+}

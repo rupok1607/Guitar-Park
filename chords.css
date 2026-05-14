@@ -1,0 +1,343 @@
+/* =========================
+   CHORD HERO
+========================= */
+
+.chord-hero{
+    position:relative;
+
+    height:60vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:url("images/chords.avif");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.chord-hero .overlay{
+    position:absolute;
+    inset:0;
+
+    background:rgba(0,0,0,0.7);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:clamp(40px,6vw,90px);
+    color:orange;
+}
+
+.hero-content p{
+    margin-top:15px;
+
+    max-width:700px;
+    margin-inline:auto;
+
+    color:#ddd;
+    font-size:18px;
+}
+
+/* =========================
+   CHORD INFO SECTION
+========================= */
+
+.chord-info{
+    padding:80px 8%;
+
+    background:#050505;
+
+    color:white;
+}
+
+.chord-info h2{
+    color:orange;
+
+    margin-top:30px;
+    margin-bottom:10px;
+
+    font-size:28px;
+}
+
+.chord-info p{
+    color:#bbb;
+
+    line-height:26px;
+
+    font-size:16px;
+}
+
+/* =========================
+   CHORD GRID
+========================= */
+
+.chord-grid{
+    padding:80px 8%;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+
+    gap:20px;
+
+    background:#050505;
+}
+
+/* BOX */
+
+.chord-box{
+    text-decoration:none;
+
+    color:white;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    font-size:26px;
+
+    transition:0.3s;
+
+    backdrop-filter:blur(10px);
+}
+
+.chord-box:hover{
+    background:orange;
+    color:black;
+
+    transform:translateY(-8px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .chord-hero{
+        height:50vh;
+    }
+
+    .chord-info{
+        padding:50px 20px;
+    }
+}
+html, body{
+    margin:0;
+    padding:0;
+    width:100%;
+    overflow-x:hidden;
+}
+
+*{
+    box-sizing:border-box;
+}
+/* =========================
+   PRO CHORD BOX UPGRADE
+========================= */
+
+.chord-grid{
+    padding:80px 8%;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+
+    gap:25px;
+
+    background:#050505;
+}
+
+/* MAIN BOX */
+
+.chord-box{
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    height:120px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:32px;
+    font-weight:bold;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,0.08),
+        rgba(255,255,255,0.02)
+    );
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(12px);
+
+    transition:0.35s ease;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* TOP GLOW LINE */
+
+.chord-box::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:3px;
+
+    background:linear-gradient(90deg,orange,#ff4d00,orange);
+}
+
+/* INNER GLOW DOT */
+
+.chord-box::after{
+    content:"";
+
+    position:absolute;
+
+    width:120px;
+    height:120px;
+
+    background:orange;
+
+    filter:blur(60px);
+
+    opacity:0.12;
+
+    border-radius:50%;
+}
+
+/* HOVER EFFECT */
+
+.chord-box:hover{
+    transform:translateY(-12px) scale(1.05);
+
+    background:rgba(255,165,0,0.12);
+
+    border:1px solid rgba(255,165,0,0.4);
+
+    box-shadow:
+    0 0 25px rgba(255,165,0,0.25),
+    0 0 60px rgba(255,165,0,0.15);
+
+    color:orange;
+}
+
+/* CLICK FEEL */
+
+.chord-box:active{
+    transform:scale(0.97);
+}
+
+/* RESPONSIVE FIX */
+
+@media(max-width:768px){
+
+    .chord-box{
+        height:100px;
+        font-size:26px;
+    }
+}
+/* =========================
+   BACK TO HOME SECTION
+========================= */
+
+.back-home{
+    padding:60px 8%;
+
+    text-align:center;
+
+    background:#050505;
+}
+
+.home-btn{
+    display:inline-block;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:18px;
+    font-weight:bold;
+
+    padding:14px 30px;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(10px);
+
+    transition:0.35s ease;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* glow line */
+
+.home-btn::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:3px;
+
+    background:linear-gradient(90deg,orange,#ff4d00,orange);
+}
+
+/* hover */
+
+.home-btn:hover{
+    background:rgba(255,165,0,0.15);
+
+    color:orange;
+
+    transform:translateY(-6px);
+
+    box-shadow:0 0 25px rgba(255,165,0,0.25);
+}
+
+/* click effect */
+
+.home-btn:active{
+    transform:scale(0.96);
+}

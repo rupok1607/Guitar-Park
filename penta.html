@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pentatonic Scales | Guitar Park</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* =========================
+   PENTATONIC PAGE
+========================= */
+
+.scale-hero{
+    position:relative;
+    min-height:65vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:url("images/chords.avif");
+    background-size:cover;
+    background-position:center;
+}
+
+.scale-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.72);
+}
+
+.scale-content{
+    position:relative;
+    z-index:2;
+    padding:20px;
+    width:90%;
+    max-width:900px;
+}
+
+.scale-content h1{
+    font-size:clamp(40px,7vw,85px);
+    color:orange;
+    margin-bottom:15px;
+}
+
+.scale-content p{
+    color:#ddd;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* =========================
+   DETAILS SECTION
+========================= */
+
+.scale-details{
+    padding:70px 8%;
+    background:#050505;
+}
+
+.scale-details h2{
+    color:orange;
+    margin-top:40px;
+    margin-bottom:15px;
+    font-size:32px;
+}
+
+.scale-details p{
+    color:#bbb;
+    line-height:30px;
+    font-size:17px;
+}
+
+.scale-details ul{
+    margin-top:15px;
+    margin-left:20px;
+}
+
+.scale-details li{
+    margin:10px 0;
+    color:#ddd;
+}
+
+.scale-details table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+.scale-details th,
+.scale-details td{
+    border:1px solid rgba(255,255,255,0.1);
+    padding:14px;
+    text-align:center;
+}
+
+.scale-details th{
+    background:rgba(255,165,0,0.1);
+    color:orange;
+}
+
+/* =========================
+   SCALE BOXES
+========================= */
+
+.scale-box-wrapper{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+
+    margin-top:60px;
+}
+
+.scale-box{
+    position:relative;
+
+    background:linear-gradient(145deg,#101010,#181818);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:22px;
+
+    padding:35px 25px;
+
+    text-decoration:none;
+
+    transition:0.35s ease;
+
+    overflow:hidden;
+}
+
+.scale-box:hover{
+    transform:translateY(-8px);
+    border-color:orange;
+    box-shadow:0 15px 35px rgba(255,165,0,0.15);
+}
+
+.scale-box h3{
+    color:orange;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.scale-box p{
+    color:#bbb;
+    line-height:28px;
+}
+
+/* glow */
+
+.scale-box::before{
+    content:"";
+    position:absolute;
+    width:200px;
+    height:200px;
+
+    background:rgba(255,165,0,0.08);
+
+    border-radius:50%;
+
+    top:-80px;
+    right:-80px;
+}
+
+/* =========================
+   FOOTER NAV
+========================= */
+
+.scale-footer{
+    padding:50px 20px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+
+    background:#080808;
+}
+
+.scale-footer a{
+    padding:12px 20px;
+    text-decoration:none;
+
+    color:white;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    transition:0.3s;
+}
+
+.scale-footer a:hover{
+    background:orange;
+    color:black;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .scale-details{
+        padding:50px 20px;
+    }
+
+    .scale-content p{
+        font-size:16px;
+    }
+
+    .scale-details h2{
+        font-size:26px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="scale-hero">
+
+    <div class="scale-overlay"></div>
+
+    <div class="scale-content">
+
+        <h1>🎸 Pentatonic Scales</h1>
+
+        <p>
+            The foundation of lead guitar, solos, rock, blues and improvisation.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- DETAILS -->
+
+<section class="scale-details">
+
+    <h2>🎼 What is a Pentatonic Scale?</h2>
+
+    <p>
+        The word <b>“Penta”</b> means <b>5</b>.
+        So, a pentatonic scale is a musical scale made up of 5 notes.
+    </p>
+
+    <p>
+        It is one of the most important and widely used scales in guitar music,
+        especially in rock, blues, metal, pop and lead guitar playing.
+    </p>
+
+    <h2>🎸 Types of Pentatonic Scales</h2>
+
+    <table>
+        <tr>
+            <th>Type</th>
+            <th>Feel</th>
+        </tr>
+
+        <tr>
+            <td>Major Pentatonic</td>
+            <td>Bright, happy ☀️</td>
+        </tr>
+
+        <tr>
+            <td>Minor Pentatonic</td>
+            <td>Emotional, bluesy 😎</td>
+        </tr>
+    </table>
+
+    <h2>🎯 Total Pentatonic Scales</h2>
+
+    <p>
+        In music there are 12 root notes.
+        That means:
+    </p>
+
+    <ul>
+        <li>12 Major Pentatonic Scales</li>
+        <li>12 Minor Pentatonic Scales</li>
+    </ul>
+
+    <p>
+        👉 Total = <b>24 Pentatonic Scales</b>
+    </p>
+
+    <h2>🎸 Why Pentatonic Scales Are Important</h2>
+
+    <ul>
+        <li>Easy to learn</li>
+        <li>Perfect for solos</li>
+        <li>Used in thousands of songs</li>
+        <li>Great for improvisation</li>
+        <li>Essential for lead guitar</li>
+    </ul>
+
+    <!-- BOXES -->
+
+    <div class="scale-box-wrapper">
+
+        <!-- MAJOR -->
+
+        <a href="major.html" class="scale-box">
+
+            <h3>☀️ Major Pentatonic</h3>
+
+            <p>
+                Bright, uplifting and melodic sound.
+                Perfect for country, pop, happy solos and smooth lead guitar.
+            </p>
+
+        </a>
+
+        <!-- MINOR -->
+
+        <a href="minor.html" class="scale-box">
+
+            <h3>🔥 Minor Pentatonic</h3>
+
+            <p>
+                Emotional, bluesy and powerful.
+                One of the most used scales in rock, blues and metal solos.
+            </p>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<section class="scale-footer">
+
+    <a href="index.html">🏠 Back to Home</a>
+
+    <a href="chords.html">🎸 Back to Chords</a>
+
+</section>
+
+</body>
+</html>
